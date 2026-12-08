@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS & Editor temp files
+.DS_Store
+~$*
+
+# Local documents & generated experiment outputs
+report/
+*.docx
+*.doc
+*.pdf
+results/
+data/synthetic/
+data/realistic/
